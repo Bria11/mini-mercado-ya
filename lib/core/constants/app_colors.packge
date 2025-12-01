@@ -1,0 +1,12 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const primary = Color(0xFF2E7D32);
+  static const secondary = Color.fromARGB(255, 122, 40, 143);
+  static const accent = Color.fromARGB(255, 51, 65, 148);
+  static const background = Color(0xFFFAFAFA);
+  static const surface = Color(0xFFFFFFFF);
+  static const error = Color.fromARGB(255, 31, 9, 160);
+  static const onPrimary = Color(0xFFFFFFFF);
+  static const onSecondary = Color(0xFF000000);
+}
